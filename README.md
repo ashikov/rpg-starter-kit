@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-0f766e?style=flat-square)](LICENSE)
 [![Language: Russian](https://img.shields.io/badge/language-Russian-475569?style=flat-square)](#быстрый-старт)
 
-**[Скачать ZIP v1.1.0](https://github.com/ashikov/rpg-starter-kit/releases/download/v1.1.0/rpg-starter-kit-v1.1.0.zip)** · [Все релизы](https://github.com/ashikov/rpg-starter-kit/releases) · [Инструкции проекта](03-project-instructions.md) · [Правила хранения](roleplaying/AGENTS.md)
+**[Скачать ZIP v1.2.0](https://github.com/ashikov/rpg-starter-kit/releases/download/v1.2.0/rpg-starter-kit-v1.2.0.zip)** · [Все релизы](https://github.com/ashikov/rpg-starter-kit/releases) · [Инструкции проекта](03-project-instructions.md) · [Правила хранения](roleplaying/AGENTS.md)
 
 Превратите ChatGPT в мастера текстовой или голосовой RPG, способного вести несколько независимых кампаний, сохранять состояние в приватном GitHub-репозитории и продолжать игру в новом чате. Жанр и механика не предопределены: вы выбираете мир и персонажа, мастер управляет остальным.
 
@@ -24,7 +24,7 @@
 
 ### 1. Подготовьте репозиторий
 
-Скачайте ZIP комплекта и `SHA256SUMS` из Assets [одного релиза](https://github.com/ashikov/rpg-starter-kit/releases/latest). Сверьте SHA-256 до распаковки. В Linux из каталога загрузки выполните `sha256sum -c SHA256SUMS`, в macOS — `shasum -a 256 -c SHA256SUMS`. В PowerShell сравните результат `Get-FileHash .\rpg-starter-kit-v1.1.0.zip -Algorithm SHA256` со строкой файла для вашей версии. При несовпадении не используйте архив.
+Скачайте ZIP комплекта и `SHA256SUMS` из Assets [одного релиза](https://github.com/ashikov/rpg-starter-kit/releases/latest). Сверьте SHA-256 до распаковки. В Linux из каталога загрузки выполните `sha256sum -c SHA256SUMS`, в macOS — `shasum -a 256 -c SHA256SUMS`. В PowerShell сравните результат `Get-FileHash .\rpg-starter-kit-v1.2.0.zip -Algorithm SHA256` со строкой файла для вашей версии. При несовпадении не используйте архив.
 
 Распакуйте архив. Определите адрес вашего приватного репозитория в формате `owner/repository` и его рабочую ветку (часто `main`). Замените `{{REPOSITORY}}` и `{{BRANCH}}` в файлах [02-repository-bootstrap-prompt.md](02-repository-bootstrap-prompt.md) и [03-project-instructions.md](03-project-instructions.md) одинаковыми реальными значениями. Не подставляйте URL с токеном.
 
@@ -120,6 +120,10 @@ GitHub хранит подтверждённое состояние, текущ�
 При изменении факта горячая сводка и подробный источник обновляются одним коммитом. Техническое обслуживание без новых игровых событий сохраняет номер и дату игрового снимка и счётчик ходов; дата обслуживания записывается отдельно. Если переносить нечего, мастер отмечает проверку, сохраняя нужные активные сведения.
 
 Git используется как журнал версий; не нужно копировать всю кампанию на каждый сейв. Состояние мастера (`gm-state.md`) отделено от сведений, известных игроку. Это логическое разделение, а не техническая защита от владельца репозитория. Не открывайте GM-файлы, если не хотите увидеть спойлеры.
+
+## Обновление с v1.1.0
+
+Обновите `roleplaying/AGENTS.md` с сохранением своих настроек и замените инструкции проекта текстом из `03-project-instructions.md` после подстановки репозитория и ветки. Для новых игр используйте обновлённый `01-world-and-launch-prompt.md`. Формат сейвов не изменился. Если у нескольких игр одинаковое название, укажите идентификатор нужной кампании при продолжении.
 
 ## Обновление с v1.0.0
 
